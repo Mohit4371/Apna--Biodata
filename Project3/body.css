@@ -1,0 +1,120 @@
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.blog-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+.btn-nav {
+  background-color: #e32652;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+/* Hero Section */
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+  align-items: center;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #222;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.btn-main {
+  display: inline-block;
+  background-color: #e32652;
+  color: white;
+  padding: 18px 45px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(227, 38, 82, 0.3);
+}
+
+.stats {
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+}
+
+.dot {
+  height: 8px;
+  width: 8px;
+  background-color: #ddd;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+/* Hero Image Section */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  max-width: 120%; /* To allow it to overflow slightly like the design */
+  transform: perspective(1000px) rotateY(-5deg); /* Slight 3D effect */
+  filter: drop-shadow(20px 20px 50px rgba(0, 0, 0, 0.1));
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-content p {
+    margin: 0 auto 40px;
+  }
+  .navbar {
+    padding: 20px;
+  }
+}

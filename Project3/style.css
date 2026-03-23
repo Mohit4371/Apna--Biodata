@@ -1,0 +1,321 @@
+/* ================= 1. GLOBAL RESET & BASE ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f0f4f8; /* Changed to a lighter base for better contrast */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ================= 2. NAVIGATION & HEADER ================= */
+.main-title {
+  color: #f8fafc;
+}
+
+header {
+  background: #0c4b61;
+  width: 100%;
+  z-index: 1000;
+}
+
+.form-field {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-field input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+nav {
+  background: #0c4b61; /* Matched to header for consistency */
+  display: flex;
+  color: #f8fafc;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  padding: 0 10%;
+  /* Fixed visibility so nav shows up */
+  opacity: 1;
+  visibility: visible;
+}
+
+.navbar {
+  color: #f8fafc;
+  text-decoration: solid;
+  text-align: center;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  align-items: center;
+}
+
+nav ul li a {
+  text-decoration: none; /* Cleaned up underline */
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00ff7b;
+}
+
+.left {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ================= 3. HERO & SECTIONS ================= */
+section {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.myButton {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #fa224e;
+  border: 2px solid brown;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-color: black;
+}
+
+.buttonone {
+  background: #fa224e;
+  width: 200px;
+  height: 50px;
+  color: #0f172a;
+  border-color: #0f172a;
+  cursor: pointer;
+  background-origin: padding-box;
+  border-radius: 20px;
+  border: 2px solid brown;
+  border-color: black;
+}
+
+.hero {
+  background: linear-gradient(rgba(45, 88, 115, 0.9), rgba(45, 88, 115, 0.9));
+  color: white;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.hero h2 {
+  color: #151515;
+  font-size: 3rem;
+}
+.hero h3 {
+  color: rgb(12, 12, 12);
+  font-size: 2rem;
+}
+.hero p {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 1.1rem;
+}
+
+/* ================= 4. FEATURES & PROJECTS ================= */
+.features-section {
+  background-color: #7d2a37;
+  color: #ffffff;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+}
+
+.icon-box {
+  background: white;
+  color: #7d2a37;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 1.5rem;
+}
+
+#projects {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.project-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: rgb(146, 210, 248);
+  color: #334155;
+  width: 300px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= 5. SKILLS & FORMS ================= */
+/* Define widths based on your HTML data */
+.html {
+  width: 90%;
+}
+.css {
+  width: 80%;
+}
+.js {
+  width: 70%;
+}
+.java {
+  width: 75%;
+}
+
+#Login {
+  background: #1e293b;
+  padding: 80px 20px;
+}
+
+#Login form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#Login input {
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+}
+
+/* ================= 6. BUTTONS ================= */
+
+#Login button {
+  padding: 12px 30px;
+  border-radius: 50px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#Login button {
+  background: #00ff7b;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+.buttonone:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 255, 123, 0.4);
+}
+
+/* ================= 7. FOOTER ================= */
+.site-footer {
+  background: #0f172a;
+  color: #94a3b8;
+  padding: 60px 10% 30px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  text-align: left;
+}
+
+.footer-col h3 {
+  color: white;
+  margin-bottom: 20px;
+}
+.footer-col ul {
+  list-style: none;
+}
+.footer-col a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.footer-col a:hover {
+  color: #00ff7b;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 1.5rem;
+  margin-top: 15px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 30px;
+  margin-top: 40px;
+  border-top: 1px solid #1e293b;
+}
+
+/* ================= 8. RESPONSIVE ================= */
+@media (max-width: 768px) {
+  nav {
+    padding: 0 5%;
+  }
+  nav ul {
+    display: none;
+  } /* Standard behavior for mobile without JS */
+  section {
+    padding: 60px 5%;
+  }
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
